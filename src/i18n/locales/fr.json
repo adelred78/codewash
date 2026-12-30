@@ -1,0 +1,37 @@
+{
+  "language": {
+    "name": "Français"
+  },
+  "demo": {
+    "title": "Signaler un bug, pour de vrai",
+    "text": "Cette page sert seulement à essayer le formulaire. Provoque une erreur, puis envoie un rapport : le serveur de test l'enregistre sur ton ordinateur.",
+    "error": "Provoquer une erreur",
+    "open": "Signaler un bug",
+    "log": "Erreurs enregistrées : {{count}}"
+  },
+  "bugReport": {
+    "title": "Tu as trouvé un bug ?",
+    "intro": "Explique-nous ce qui s'est passé : le rapport part directement à l'équipe.",
+    "descriptionLabel": "Que s'est-il passé ?",
+    "descriptionPlaceholder": "Étapes pour reproduire, ce que tu attendais, ce que tu as vu...",
+    "screenshotsLabel": "Captures d'écran (facultatif, {{max}} maximum)",
+    "screenshotsSelected": "{{count}} capture(s) sélectionnée(s)",
+    "includeGameFiles": "Joindre mes fichiers de jeu (sauvegarde)",
+    "includeErrorLogs": "Joindre le journal d'erreurs ({{count}} erreur(s))",
+    "notConfigured": "Le signalement n'est pas configuré : aucun contact n'est défini.",
+    "cancel": "Annuler",
+    "send": "Envoyer le rapport",
+    "sending": "Envoi...",
+    "sentTitle": "Rapport envoyé !",
+    "sentMessage": "Numéro du rapport : {{id}}",
+    "close": "Fermer",
+    "errors": {
+      "descriptionTooShort": "Décris le bug en au moins {{min}} caractères.",
+      "tooManyScreenshots": "Tu peux joindre {{max}} captures d'écran maximum.",
+      "notAnImage": "Les captures d'écran doivent être des images.",
+      "screenshotTooBig": "Chaque capture doit faire moins de 2 Mo.",
+      "noContact": "Aucun contact n'est configuré pour recevoir le rapport.",
+      "sendFailed": "Le rapport n'a pas pu être envoyé. Réessaie plus tard."
+    }
+  }
+}

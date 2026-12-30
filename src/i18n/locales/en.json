@@ -1,0 +1,37 @@
+{
+  "language": {
+    "name": "English"
+  },
+  "demo": {
+    "title": "Report a bug, for real",
+    "text": "This page is only here to try the form. Cause an error, then send a report: the test server saves it on your computer.",
+    "error": "Cause an error",
+    "open": "Report a bug",
+    "log": "Errors recorded: {{count}}"
+  },
+  "bugReport": {
+    "title": "Discovered a bug?",
+    "intro": "Tell us what happened: the report goes straight to the team.",
+    "descriptionLabel": "What happened?",
+    "descriptionPlaceholder": "Steps to reproduce, what you expected, what you saw...",
+    "screenshotsLabel": "Screenshots (optional, up to {{max}})",
+    "screenshotsSelected": "{{count}} screenshot(s) selected",
+    "includeGameFiles": "Attach my game files (save data)",
+    "includeErrorLogs": "Attach the error log ({{count}} error(s))",
+    "notConfigured": "Bug reporting is not configured: no contact has been set.",
+    "cancel": "Cancel",
+    "send": "Send report",
+    "sending": "Sending...",
+    "sentTitle": "Report sent!",
+    "sentMessage": "Report number: {{id}}",
+    "close": "Close",
+    "errors": {
+      "descriptionTooShort": "Please describe the bug in at least {{min}} characters.",
+      "tooManyScreenshots": "You can attach up to {{max}} screenshots.",
+      "notAnImage": "Screenshots must be images.",
+      "screenshotTooBig": "Each screenshot must be under 2 MB.",
+      "noContact": "No contact is configured to receive the report.",
+      "sendFailed": "The report could not be sent. Please try again later."
+    }
+  }
+}
